@@ -12,6 +12,9 @@ in VS Code Terminal:
 cd little-lemon
 npm install
 
+Tailwind is installed but not imported in the main style: App.css 
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init
 
 ##Folder Structure: 
 little-lemon/
@@ -95,4 +98,5 @@ npm test -- --watchAll=false
 npm test -- --clearCache
 rm -rf node_modules package-lock.json
 npm install
+
 
